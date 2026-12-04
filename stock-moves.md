@@ -1,12 +1,12 @@
 # Stock Moves by Month
 
-Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month pair (e.g. 1-2 = Jan → Feb). International stocks are listed by ticker. Under each month, the futures item with the biggest monthly move: 롱 if it went up, 숏 if it went down.
+Each month pair (e.g. 1-2 = Jan → Feb) has: the top 10 gainers across all markets (KOSPI, KOSDAQ, International; international stocks listed by ticker), the futures item with the biggest monthly change (롱 if it went up, 숏 if it went down), and the Mag 7 + NFLX (상장 전 = not IPO'd yet).
 
 ## 2000
 
 ### May → June (5-6)
 
-| # | Stock | Movement |
+| # | Stock | Change |
 |---|---|---|
 | 1 | 솔본 (구 새롬기술) | +103.5% |
 | 2 | 대한광통신 | +99.9% |
@@ -21,6 +21,19 @@ Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month 
 
 **Futures: biggest mover**
 
-| Futures | Movement | Call |
+| Futures | Change | Call |
 |---|---|---|
 | 천연가스 (100만 BTU) | +18.0% | 롱 |
+
+**Mag 7 + NFLX**
+
+| Ticker | Change |
+|---|---|
+| AAPL | +26.0% |
+| MSFT | +29.3% |
+| NVDA | +13.0% |
+| META | 상장 전 |
+| NFLX | 상장 전 |
+| TSLA | 상장 전 |
+| AMZN | -23.9% |
+| GOOGL | 상장 전 |
