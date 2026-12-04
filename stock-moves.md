@@ -1,6 +1,6 @@
 # Stock Moves by Month
 
-Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month pair (e.g. 1-2 = Jan → Feb). International stocks are listed by ticker. Under each month, the futures item with the biggest monthly move: Long if it went up, Short if it went down.
+Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month pair (e.g. 1-2 = Jan → Feb). International stocks are listed by ticker. Under each month, the futures item with the biggest monthly move: 롱 if it went up, 숏 if it went down.
 
 ## 2000
 
@@ -23,4 +23,4 @@ Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month 
 
 | Futures | Movement | Call |
 |---|---|---|
-| 천연가스 (Natural Gas) | +18.0% | Long |
+| 천연가스 (100만 BTU) | +18.0% | 롱 |
