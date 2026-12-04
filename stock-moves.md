@@ -30,10 +30,10 @@ Each month pair (e.g. 1-2 = Jan → Feb) has: the top 10 gainers across all mark
 | Ticker | Change |
 |---|---|
 | AAPL | +26.0% |
+| AMZN | -23.9% |
 | MSFT | +29.3% |
 | NVDA | +13.0% |
+| GOOGL | 상장 전 |
 | META | 상장 전 |
 | NFLX | 상장 전 |
 | TSLA | 상장 전 |
-| AMZN | -23.9% |
-| GOOGL | 상장 전 |
