@@ -1,6 +1,6 @@
 # Stock Moves by Month
 
-Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month pair (e.g. 1-2 = Jan → Feb). International stocks are listed by ticker.
+Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month pair (e.g. 1-2 = Jan → Feb). International stocks are listed by ticker. Under each month, the futures item with the biggest monthly move: Long if it went up, Short if it went down.
 
 ## 2000
 
@@ -18,3 +18,9 @@ Top 10 gainers across all markets (KOSPI, KOSDAQ, International) for each month 
 | 8 | LS일렉트릭 | +48.3% |
 | 9 | 신세계 | +45.4% |
 | 10 | REGN | +44.3% |
+
+**Futures: biggest mover**
+
+| Futures | Movement | Call |
+|---|---|---|
+| 천연가스 (Natural Gas) | +18.0% | Long |
