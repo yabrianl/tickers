@@ -1,12 +1,19 @@
 # tickers
 
-Monthly stock moves, one file per year. Each month pair (e.g. 4-5 = Apr → May) has:
+월별 주식 상승 종목 정리.
 
-- **Top 10 gainers** (only +15% or more, so slow months can have fewer than 10) across all markets (KOSPI, KOSDAQ, International; international stocks listed by ticker)
-- **Futures: biggest mover**: 롱 if it went up, 숏 if it went down
-- **Mag 7**: alphabetical, 상장 전 (not IPO'd yet) at the bottom
+## 보는 법
 
-## Years
+이 저장소 메인 화면의 **Code** 탭에서 연도별 파일을 눌러서 보면 됨. 표는 연도별로 파일이 나뉘어 있음:
 
 - [1998](1998.md)
 - [2000](2000.md)
+
+파일 안에서는 월별로 나뉘어 있음. 예를 들어 **4-5**는 4월에 사서 5월에 판다는 뜻.
+
+## 월별 내용
+
+- **상승 종목**: 코스피, 코스닥, 해외 전체 합쳐서 가장 많이 오른 종목 최대 10개 (+15% 이상만). 해외 종목은 티커로 표시.
+- **선물**: 그 달에 가장 많이 움직인 선물 하나. 올랐으면 **롱**, 내렸으면 **숏**.
+- **Mag 7**: AAPL, AMZN, GOOGL, META, MSFT, NVDA, TSLA. 알파벳 순서, 아직 상장 안 된 건 **상장 전**으로 맨 아래.
+- **코인**: 나중에 코인이 생기는 시점부터 추가 예정.
